@@ -1,6 +1,22 @@
 # ZoneGuardian
 
-## Current builds / Versiones actuales — 2026-11-04
+## Current version / Versión actual: 4.0.0
+
+### English
+
+Reworked area protection with an audit, templates, activity log and an optional client Codex. Dedicated server protection also works with unmodified clients.
+
+### Español
+
+Protección de zonas renovada con auditoría, plantillas, registro y códice de cliente opcional. El servidor protege también a quienes usan el cliente sin el mod.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738034/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
+## Builds / Versiones — 2026-11-04
 
 | Side / Lado | Version / Versión | File / Archivo |
 |---|---|---|
